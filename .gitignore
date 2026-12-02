@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+data/
+db/
+reports/
+runtime/
+
+# 持仓镜像含真实资产信息，不入库
+holdings.yaml
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
